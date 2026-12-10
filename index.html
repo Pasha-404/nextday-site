@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f0e7">
+  <meta name="description" content="«На завтра» — приложение для Android. Запишите планы сегодня и откройте готовый список завтра.">
+  <title>На завтра (NextDay) — планы на завтра</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --background: #f4f0e7;
+      --paper: #fffcf6;
+      --ink: #202a34;
+      --muted: #545c5d;
+      --accent: #145f64;
+      --line: #ded9ce;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--ink);
+      font: 1.0625rem/1.65 system-ui, sans-serif;
+      overflow-wrap: anywhere;
+    }
+
+    main {
+      width: min(100% - 2rem, 48rem);
+      margin: clamp(1rem, 6vw, 4rem) auto;
+      padding: clamp(1rem, 5vw, 3.5rem);
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 1.5rem;
+    }
+
+    header { padding-bottom: 1.5rem; }
+
+    .app-name {
+      margin: 0 0 .5rem;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    h1, h2 { line-height: 1.22; }
+
+    h1 {
+      margin: 0 0 1rem;
+      font-size: clamp(1.8rem, 5vw, 3rem);
+    }
+
+    h2 {
+      margin: 0 0 .65rem;
+      font-size: 1.3rem;
+    }
+
+    section {
+      padding: 1.35rem 0;
+      border-top: 1px solid var(--line);
+    }
+
+    section:last-child { padding-bottom: 0; }
+
+    p { margin: 0 0 .7rem; }
+
+    p:last-child { margin-bottom: 0; }
+
+    ul {
+      margin: .7rem 0;
+      padding-inline-start: 1.2em;
+    }
+
+    li + li { margin-top: .4rem; }
+
+    .date {
+      color: var(--muted);
+      font-size: .95rem;
+    }
+
+    a {
+      color: var(--accent);
+      text-underline-offset: .17em;
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="app-name">Приложение для Android</p>
+      <h1>На завтра (NextDay)</h1>
+      <p>Запишите сегодня, что хотите сделать завтра. На следующий день список уже будет под рукой.</p>
+    </header>
+    <section>
+      <h2>Как это работает</h2>
+      <p>Добавляйте дела текстом или голосом. Если важно время, выберите час для напоминания. На следующий день откройте список и отметьте выполненное.</p>
+      <p>В настройках можно включить ежедневное напоминание заглянуть в планы.</p>
+    </section>
+    <section>
+      <h2>Резервные копии</h2>
+      <p>Планы хранятся на устройстве. Копию можно сохранить в файл или в папку NextDay на своём Google Диске и позже восстановить. Доступ к Диску запрашивается, когда вы выбираете сохранение или восстановление через Google Drive.</p>
+      <p><a href="privacy/">Политика конфиденциальности</a></p>
+    </section>
+    <section>
+      <h2>Поддержка</h2>
+      <p>Напишите на <a href="mailto:pasha-ku@yandex.ru">pasha-ku@yandex.ru</a>.</p>
+    </section>
+  </main>
+</body>
+</html>
